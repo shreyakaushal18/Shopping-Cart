@@ -45,7 +45,21 @@ body {
     width: 100%;
 }
 
-/*Header Start*/
+.logo {
+    width: 135px;
+    height: auto;
+    border-radius: 20%;
+    object-fit: fill;
+}
 
+/*Header Start*/
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: #ffff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
 /*Home page*/
 
